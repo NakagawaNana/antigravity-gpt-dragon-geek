@@ -1,0 +1,27 @@
+# GPT 龙娘 · Geek (Antigravity UI Theme)
+
+一个 **日光淡紫（Sunlit Lavender）** 风格的 [Google Antigravity](https://antigravity.google) 自定义浅色主题插件，以 **GPT 白色龙娘** 像素风为核心，融合上升像素泡泡、龙族金币、龙息火花与阳光木质书桌。
+
+---
+
+## ✨ Features / 特色
+
+- **日光淡紫浅色配色（Light）**：主背景 `#f2eefc`、卡片 `#fcfbff`、侧栏 `#e8e3f7`，搭配清透紫罗兰主色（`#6356d6`）与高可读性深色正文，白天长时间使用清爽护眼。
+- **Home 壁纸（`assets/gpt-dragon-home.png`）**：柔白淡紫星环 + 上半部居中坐姿白色龙娘与像素金币/星光。
+- **Chat 动态背景（`assets/gpt-dragon-chat.svg`）**：像素泡泡、三色 16-bit 龙息火焰、像素龙金币与多组错峰轮播小场景，完整支持 `prefers-reduced-motion`。
+- **输入框上方阳光书桌（`assets/gpt-dragon-column.svg`）**：台灯、书堆、绿植、金币与微动态白色龙娘摆件。
+
+---
+
+## 📦 Installation / 安装方式
+
+1. 将本仓库复制到 Antigravity 全局插件目录：
+   - **Windows (PowerShell)**:
+     ```powershell
+     git clone https://github.com/NakagawaNana/antigravity-gpt-dragon-geek.git "$HOME\.gemini\config\plugins\gpt-dragon-geek"
+     ```
+   - **macOS / Linux**:
+     ```bash
+     git clone https://github.com/NakagawaNana/antigravity-gpt-dragon-geek.git ~/.gemini/config/plugins/gpt-dragon-geek
+     ```
+2. 在 Antigravity 中打开 **Settings > Appearance > Preset**，选择 **`GPT 龙娘 · Geek`**。
