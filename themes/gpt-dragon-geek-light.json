@@ -1,0 +1,62 @@
+{
+  "id": "gpt-dragon-geek-light",
+  "label": "GPT 龙娘 · Geek",
+  "mode": "light",
+  "seeds": {
+    "background": "#f2eefc",
+    "foreground": "#1c1a33",
+    "primary": "#6356d6",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#553ec2",
+    "sidebar": "#e8e3f7",
+    "card": "#fcfbff",
+    "homeGlow": "#7c6cf028",
+    "border": "#4c438022",
+    "cardBorder": "#6356d636",
+    "link": "#4f46e5",
+    "success": "#0f8a6e",
+    "warning": "#b45309",
+    "error": "#db2777",
+    "sidebarStrong": "#dfd8f4",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#4c43803d",
+    "cardBorderStrong": "#6356d658"
+  },
+  "syntax": {
+    "comment": "#6e7694",
+    "punctuation": "#64748b",
+    "property": "#2563eb",
+    "deleted": "#db2777",
+    "inserted": "#0d9488",
+    "tag": "#be185d",
+    "constant": "#b45309",
+    "number": "#c2410c",
+    "string": "#0f766e",
+    "attrName": "#7c3aed",
+    "builtin": "#0284c7",
+    "operator": "#5b46c4",
+    "variable": "#1e293b",
+    "attrValue": "#0f766e",
+    "keyword": "#6d28d9",
+    "function": "#2563eb",
+    "className": "#b45309",
+    "regex": "#db2777"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gpt-dragon-home.png",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/gpt-dragon-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/gpt-dragon-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
